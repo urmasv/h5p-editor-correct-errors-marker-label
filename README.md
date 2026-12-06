@@ -2,7 +2,7 @@
 
 *Eesti keeles · [English](#english)*
 
-Sisutüübi [H5P.CorrectErrors](https://github.com/urmasv/H5P.CorrectErrors) („Paranda tekst“) redaktori abiteek. Ei ole iseseisvalt käivitatav (`runnable: 0`).
+Sisutüübi [H5P.CorrectErrors](https://github.com/urmasv/h5p-correct-errors) („Paranda tekst“) redaktori abiteek. Ei ole iseseisvalt käivitatav (`runnable: 0`).
 
 **Näidisfailid:** https://urmasvessin.ee/testid/h5p/h5p-sisutuup-correct-errors-paranda-tekst/
 
@@ -33,7 +33,7 @@ UrmasV
 
 *[Eesti keeles](#h5peditorcorrecterrorsmarkerlabel) · English*
 
-Editor helper library for the content type [H5P.CorrectErrors](https://github.com/urmasv/H5P.CorrectErrors) ("Correct Errors"). It is not runnable on its own (`runnable: 0`).
+Editor helper library for the content type [H5P.CorrectErrors](https://github.com/urmasv/h5p-correct-errors) ("Correct Errors"). It is not runnable on its own (`runnable: 0`).
 
 **Sample files:** https://urmasvessin.ee/testid/h5p/h5p-sisutuup-correct-errors-paranda-tekst/
 
